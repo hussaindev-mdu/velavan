@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+qa-screenshots
+.taste-skill
+.img2threejs
